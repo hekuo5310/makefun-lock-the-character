@@ -20,7 +20,7 @@ const parts = [
   'face drift→raise ref weight; outfit morph→add anchor words; lip-sync',
   'off→re-time audio before regenerating.',
 ];
-const entry = parts.join(' ');
+const entry = parts.join(' ').trim();
 
 if ([...entry].length > 1000) {
   throw new Error('entry exceeds the 1000 character cap');
